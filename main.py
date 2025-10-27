@@ -12,7 +12,7 @@ try:
     blocklist = [i for i in open(BLOCKLIST_PATH).read().splitlines() if i]
 except FileNotFoundError:
     print(f"Sorry, I couldn't find blocklist file {BLOCKLIST_PATH}")
-    print("Can you please create it and put there the list of programs you don't want me to show when I'm lazyblocked? 👉👈🥺")
+    print("Can you please create it and put there the list of programs you don't want me to open when I'm lazyblocked? 👉👈🥺")
     exit(1)
 
 path = [d for d in os.environ['PATH'].split(':') if os.path.isdir(d)]
